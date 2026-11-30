@@ -37,6 +37,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Octo](https://octo-models.github.io)** – Transformer-based generalist robot policy pretrained on 800k trajectories. Flexible conditioning on goal images or language. [Docs](https://github.com/octo-models/octo)
 - **[Cosmos Policy](https://github.com/NVlabs/cosmos-policy)** – Fine-tunes the Cosmos-Predict2-2B video foundation model for robot visuomotor control. Jointly predicts action chunks, future proprioception, and value estimates; supports best-of-N planning. Evaluated on LIBERO, RoboCasa, and ALOHA. [Docs](https://nvidia-cosmos.github.io/cosmos-cookbook/recipes/post_training/predict2/cosmos_policy/post_training.html)
 - **[CrossFormer](https://crossformer-model.github.io)** – Transformer policy trained on 900k trajectories across 30 embodiments. Single model weights control arms, wheeled robots, quadcopters, and quadrupeds via language or goal-image conditioning. [Docs](https://github.com/rail-berkeley/crossformer)
+- **[GigaBrain-0](https://github.com/open-gigaai/giga-brain-0)** – Vision-language-action model trained with world-model-generated data. Code, training workflow, and model weights on Hugging Face.
 - **[HoloMotion](https://github.com/HorizonRobotics/HoloMotion)** – Foundation model for humanoid whole-body control from Horizon Robotics. End-to-end pipeline for motion retargeting, distributed training, and ROS 2 deployment on real hardware (Unitree G1). Pre-trained weights on HuggingFace. [Docs](https://holomotion.readthedocs.io)
 - **[HuggingFace SmolVLA](https://huggingface.co/blog/smolvla)** – Compact VLA model from HuggingFace designed to run on consumer hardware while retaining generalist behaviour. [Docs](https://github.com/huggingface/lerobot)
 - **[MolmoBot](https://allenai.github.io/MolmoBot/)** – Ai2 robot manipulation model suite trained entirely in simulation. Achieves zero-shot real-world transfer on Franka FR3 and RB-Y1 without real-world training data. [Docs](https://github.com/allenai/MolmoBot)
@@ -44,7 +45,9 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Physical Intelligence π-0](https://www.physicalintelligence.company)** – General-purpose robot foundation model from Physical Intelligence. Weights partially released; commercial access via partners.
 - **[RoboVLMs](https://robovlms.github.io)** – Unified framework for building VLA models from any VLM backbone. Integrates 8 VLM architectures (KosMos, PaLiGemma, Qwen, LLaVA, etc.) into robotic policies within 30 lines of code. Evaluated on CALVIN, SimplerEnv, and real-robot tasks. Nature Machine Intelligence 2026. [Docs](https://github.com/Robot-VLAs/RoboVLMs)
 - **[RT-X / RT-2](https://robotics-transformer-x.github.io)** – Google DeepMind's RT-X family of generalist robotics transformers and the Open X-Embodiment dataset that underpins them.
+- **[starVLA](https://github.com/starVLA/starVLA)** – Modular codebase for building and training vision-language-action models, with swappable VLM backbones and action heads.
 - **[UniVLA](https://github.com/OpenDriveLab/UniVLA)** – VLA that learns task-centric latent actions from cross-embodiment videos without action labels. Single generalist policy covers manipulation and navigation; pretrains in ~960 GPU-hours. SOTA on CALVIN, LIBERO, and SimplerEnv. RSS 2025.
+- **[X-VLA](https://github.com/2toinf/X-VLA)** – Soft-prompted transformer vision-language-action model for cross-embodiment robot control (ICLR 2026). Code and checkpoints are released.
 
 ## World Models
 
@@ -53,7 +56,10 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[V-JEPA 2](https://ai.meta.com/research/v-jepa/)** – Meta FAIR's non-generative video predictive model. Learns world representations useful for planning and robot perception. [Docs](https://github.com/facebookresearch/jepa)
 - **[NVIDIA Cosmos](https://www.nvidia.com/en-us/ai/cosmos/)** – World foundation-model platform for physical AI. Cosmos-Predict generates physics-aware video from text, image, video, or sensor inputs. [Docs](https://docs.nvidia.com/cosmos/latest/introduction.html)
 - **[1X World Model](https://www.1x.tech/discover/introducing-our-world-model)** – Humanoid-centric world model from 1X. Generates high-fidelity first-person rollouts for policy evaluation in simulation.
+- **[Ctrl-World](https://github.com/Robert-gyj/Ctrl-World)** – Controllable action-conditioned world model for evaluating and improving manipulation policies in imagination (ICLR 2026). Checkpoint on Hugging Face.
+- **[DreamDojo](https://dreamdojo-world.github.io)** – Generalist robot world model pretrained on large-scale human video, with official code (ICML 2026). [Docs](https://github.com/NVIDIA/DreamDojo)
 - **[LingBot-VA](https://github.com/robbyant/lingbot-va)** – Causal video-action world model for generalist robot control from Ant Group. AR diffusion framework with dual-stream MoT architecture unifies visual prediction and action inference; SOTA on RoboTwin 2.0 and LIBERO benchmarks.
+- **[OpenDW](https://github.com/dexmal/opendw)** – Unified world-action model for future video prediction, action generation, and value estimation. Weights and code released.
 
 ## Simulation and Physics Engines
 
@@ -93,6 +99,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[mjlab](https://github.com/mujocolab/mjlab)** – Lightweight GPU-accelerated robot learning framework combining Isaac Lab's manager-based API with MuJoCo Warp. Minimal dependencies, multi-GPU support, and direct access to native MuJoCo data structures. Ships humanoid velocity-tracking and motion-imitation environments. [Docs](https://mujocolab.github.io/mjlab/) | SDK: Python
 - **[MuJoCo Playground](https://playground.mujoco.org)** – GPU-accelerated suite of robot learning environments built on MJX. Supports locomotion, manipulation, and dexterous hands with zero-shot sim-to-real transfer. [Docs](https://github.com/google-deepmind/mujoco_playground) | SDK: Python
 - **[OpenVLA-OFT](https://openvla-oft.github.io)** – Fine-tuning recipe for VLA models combining parallel decoding, action chunking, and continuous-action regression. Achieves 25-50x inference speedup and 97.1% on LIBERO; tested on bimanual ALOHA hardware. [Docs](https://github.com/moojink/openvla-oft)
+- **[ProtoMotions](https://nvlabs.github.io/ProtoMotions/)** – GPU-accelerated simulation and learning framework for training physically simulated humanoids and digital humans.
 - **[RLinf](https://github.com/RLinf/RLinf)** – Scalable RL infrastructure for training embodied AI and VLA models. Supports PPO, GRPO, and SAC across ManiSkill, LIBERO, Isaac Lab, RoboTwin, and real robot hardware. 2.4x throughput vs prior frameworks via macro-to-micro flow transformation.
 - **[RLlib (Ray)](https://docs.ray.io/en/latest/rllib/index.html)** – Scalable RL library part of Ray. Distributes training across clusters; supports most standard algorithms. SDK: Python
 - **[Rofunc](https://github.com/Skylark0924/Rofunc)** – Full-process Python package for robot learning from demonstration and manipulation. Covers demo collection, preprocessing, IL/RL algorithms, and sim deployment on IsaacGym and Genesis. [Docs](https://rofunc.readthedocs.io) | SDK: Python
@@ -108,6 +115,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[RLBench](https://sites.google.com/view/rlbench)** – Large-scale benchmark for robot learning with 100+ tasks built on CoppeliaSim. [Docs](https://github.com/stepjam/RLBench)
 - **[LIBERO](https://libero-project.github.io)** – Benchmark for lifelong robot learning. 130 tasks across four skill categories, with standard splits and evaluation protocols. [Docs](https://github.com/Lifelong-Robot-Learning/LIBERO)
 - **[AgiBot World](https://agibot-world.com)** – Large-scale bimanual manipulation dataset with 1M+ trajectories from 100 robots across 100+ real-world scenarios. Includes the GO-1 foundation model and LeRobot-based toolchain. [Docs](https://github.com/OpenDriveLab/AgiBot-World)
+- **[BEHAVIOR-1K](https://behavior.stanford.edu)** – Embodied AI benchmark and platform of 1,000 household activities, with simulator, assets, and demonstrations.
 - **[DROID](https://droid-dataset.github.io)** – 76k in-the-wild Franka manipulation trajectories (350 h) collected across 564 scenes at 13 institutions. Dataset, policy-learning code, and hardware setup guide are open source. [Docs](https://github.com/droid-dataset/droid_policy_learning)
 - **[Gymnasium-Robotics](https://robotics.farama.org)** – Farama Foundation's collection of MuJoCo-based RL environments for robotics. Includes Fetch arm, Shadow Hand, Franka Kitchen, Adroit, and multi-agent variants. Gymnasium API compatible. [Docs](https://robotics.farama.org/index.html) | SDK: Python
 - **[HumanoidBench](https://humanoid-bench.github.io)** – Simulated humanoid benchmark with 27 whole-body control tasks (12 locomotion + 15 manipulation) on MuJoCo. Supports H1, Digit, Shadow Hand, and Robotiq grippers. RSS 2024. [Docs](https://github.com/carlosferrazza/humanoid-bench) | SDK: Python
@@ -123,6 +131,8 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 - **[ROS 2](https://www.ros.org)** – Standard robotics middleware. DDS-based messaging, real-time support, and a massive ecosystem of drivers and tools. [Docs](https://docs.ros.org/en/jazzy/)
 - **[Dora-rs](https://dora-rs.ai)** – Low-latency dataflow robotics runtime written in Rust. Python-friendly; often faster than ROS 2 for perception pipelines. [Docs](https://dora-rs.ai/docs/) | SDK: Python, Rust
+- **[Copper](https://github.com/copper-project/copper-rs)** – Rust runtime for building, running, recording, and deterministically replaying static robot task graphs, from Linux to bare metal.
+- **[Eclipse Zenoh](https://zenoh.io)** – Pub/sub, query, and storage protocol. ROS 2 supports it as an RMW implementation via rmw_zenoh. [Docs](https://zenoh.io/docs/)
 
 ## Teleop and Data Collection
 
@@ -131,9 +141,11 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[LeRobot SO-100 Arm](https://github.com/TheRobotStudio/SO-ARM100)** – Open-source 6-DOF arm co-developed with HuggingFace LeRobot. ~$120 BOM; standard entry-point for homegrown robot data.
 - **[Mobile ALOHA](https://mobile-aloha.github.io)** – Low-cost bimanual mobile-manipulation platform with open hardware and teleop code. Reference data-collection rig. [Docs](https://github.com/MarkFzp/mobile-aloha)
 - **[GELLO](https://wuphilipp.github.io/gello_site/)** – Low-cost, 3D-printable intuitive teleoperation system for arm manipulators. Popular for collecting demonstration data. [Docs](https://github.com/wuphilipp/gello_software)
+- **[NVIDIA Isaac Capture](https://github.com/NVIDIA/IsaacCapture)** – Shared capture stack for teleoperation (Isaac Teleop) and egocentric human-data capture, with device plugins and retargeters. [Docs](https://nvidia.github.io/IsaacCapture/)
 - **[SO-ARM 102](https://github.com/roboninecom/SO-ARM-102)** – 3D-printable leader-follower arm with 5 DOF plus a parallel gripper for LeRobot teleoperation and imitation learning; public CAD, BOM, printing projects and follower URDF. [Docs](https://github.com/roboninecom/SO-ARM-102/blob/main/docs/assembly-guide.md)
 - **[ToddlerBot](https://toddlerbot.github.io)** – Low-cost (~$6k) 30-DOF open-source humanoid platform from Stanford for loco-manipulation research. 3D-printed design, full Python software stack with RL and diffusion-policy training, and built-in teleoperation interface for demo collection. CoRL 2025. [Docs](https://github.com/hshi74/toddlerbot)
 - **[Unitree XR Teleoperate](https://github.com/unitreerobotics/xr_teleoperate)** – Teleoperation of Unitree humanoid robots via Apple Vision Pro and Meta Quest 3. Supports arm, dexterous hand, and whole-body control with simulation mode.
+- **[XLeRobot](https://github.com/Vector-Wangel/XLeRobot)** – Open-hardware dual-arm mobile robot built on LeRobot and SO-101 for low-cost data collection and policy learning. [Docs](https://xlerobot.readthedocs.io)
 
 ## SDKs and Developer Tooling
 
@@ -142,7 +154,9 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Open3D](https://www.open3d.org)** – 3D data processing library with point-cloud registration, reconstruction, and a modern ML module. [Docs](https://www.open3d.org/docs/release/) | SDK: Python, C++
 - **[PyTorch3D](https://pytorch3d.org)** – Reusable 3D components in PyTorch from Meta FAIR. Differentiable rendering, mesh ops, and point-cloud primitives. [Docs](https://pytorch3d.readthedocs.io) | SDK: Python
 - **[NVIDIA GR00T](https://github.com/NVIDIA/Isaac-GR00T)** – NVIDIA's open humanoid foundation-model toolkit. Training recipes, policies, and data-generation pipelines for humanoids. [Docs](https://developer.nvidia.com/isaac-gr00t)
+- **[cuRobo](https://nvlabs.github.io/curobo/latest/)** – CUDA-accelerated library for inverse kinematics, collision checking, and trajectory optimization.
 - **[GR00T-WholeBodyControl](https://nvlabs.github.io/GR00T-WholeBodyControl/)** – Unified platform for training and deploying humanoid whole-body controllers. Includes SONIC, a behavior foundation model trained on large-scale motion-capture data for walking, manipulation, and VR teleoperation. [Docs](https://github.com/NVlabs/GR00T-WholeBodyControl)
+- **[Rerun](https://rerun.io)** – SDK and viewer for logging, visualizing, and querying multimodal robotics and sensor data. [Docs](https://rerun.io/docs)
 
 ## Templates and Example Projects
 
