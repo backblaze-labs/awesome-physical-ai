@@ -114,6 +114,33 @@
   b2_integration: ""
   last_verified: 2026-05-04
 
+- name: starVLA
+  url: https://github.com/starVLA/starVLA
+  description: Modular codebase for building and training vision-language-action models, with swappable VLM backbones and action heads.
+  category: robotics-foundation-models
+  github: starVLA/starVLA
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: X-VLA
+  url: https://github.com/2toinf/X-VLA
+  description: Soft-prompted transformer vision-language-action model for cross-embodiment robot control (ICLR 2026). Code and checkpoints are released.
+  category: robotics-foundation-models
+  github: 2toinf/X-VLA
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: GigaBrain-0
+  url: https://github.com/open-gigaai/giga-brain-0
+  description: Vision-language-action model trained with world-model-generated data. Code, training workflow, and model weights on Hugging Face.
+  category: robotics-foundation-models
+  github: open-gigaai/giga-brain-0
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- World Models ----------------
 
 - name: NVIDIA Cosmos
@@ -150,6 +177,34 @@
   license: Apache-2.0
   b2_integration: ""
   last_verified: 2026-05-04
+
+- name: DreamDojo
+  url: https://dreamdojo-world.github.io
+  docs_url: https://github.com/NVIDIA/DreamDojo
+  description: Generalist robot world model pretrained on large-scale human video, with official code (ICML 2026).
+  category: world-models
+  github: NVIDIA/DreamDojo
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: OpenDW
+  url: https://github.com/dexmal/opendw
+  description: Unified world-action model for future video prediction, action generation, and value estimation. Weights and code released.
+  category: world-models
+  github: dexmal/opendw
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Ctrl-World
+  url: https://github.com/Robert-gyj/Ctrl-World
+  description: Controllable action-conditioned world model for evaluating and improving manipulation policies in imagination (ICLR 2026). Checkpoint on Hugging Face.
+  category: world-models
+  github: Robert-gyj/Ctrl-World
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Simulation and Physics Engines ----------------
 
@@ -517,6 +572,15 @@
   b2_integration: ""
   last_verified: 2026-06-01
 
+- name: ProtoMotions
+  url: https://nvlabs.github.io/ProtoMotions/
+  description: GPU-accelerated simulation and learning framework for training physically simulated humanoids and digital humans.
+  category: robot-learning-frameworks
+  github: NVlabs/ProtoMotions
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Datasets and Benchmarks ----------------
 
 - name: Open X-Embodiment
@@ -647,6 +711,15 @@
   b2_integration: ""
   last_verified: 2026-05-04
 
+- name: BEHAVIOR-1K
+  url: https://behavior.stanford.edu
+  description: Embodied AI benchmark and platform of 1,000 household activities, with simulator, assets, and demonstrations.
+  category: datasets-and-benchmarks
+  github: StanfordVL/BEHAVIOR-1K
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Robot Middleware and Runtime ----------------
 
 - name: ROS 2
@@ -671,6 +744,25 @@
     - {language: Rust}
   b2_integration: ""
   last_verified: 2026-04-17
+
+- name: Copper
+  url: https://github.com/copper-project/copper-rs
+  description: Rust runtime for building, running, recording, and deterministically replaying static robot task graphs, from Linux to bare metal.
+  category: robot-middleware-and-runtime
+  github: copper-project/copper-rs
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Eclipse Zenoh
+  url: https://zenoh.io
+  docs_url: https://zenoh.io/docs/
+  description: Pub/sub, query, and storage protocol. ROS 2 supports it as an RMW implementation via rmw_zenoh.
+  category: robot-middleware-and-runtime
+  github: eclipse-zenoh/zenoh
+  license: EPL-2.0 OR Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Teleop and Data Collection ----------------
 
@@ -730,6 +822,26 @@
   b2_integration: ""
   last_verified: 2026-05-04
 
+- name: NVIDIA Isaac Capture
+  url: https://github.com/NVIDIA/IsaacCapture
+  docs_url: https://nvidia.github.io/IsaacCapture/
+  description: Shared capture stack for teleoperation (Isaac Teleop) and egocentric human-data capture, with device plugins and retargeters.
+  category: teleop-and-data-collection
+  github: NVIDIA/IsaacCapture
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: XLeRobot
+  url: https://github.com/Vector-Wangel/XLeRobot
+  docs_url: https://xlerobot.readthedocs.io
+  description: Open-hardware dual-arm mobile robot built on LeRobot and SO-101 for low-cost data collection and policy learning.
+  category: teleop-and-data-collection
+  github: Vector-Wangel/XLeRobot
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- SDKs and Developer Tooling ----------------
 
 - name: PyTorch3D
@@ -776,6 +888,25 @@
   license: Apache-2.0
   b2_integration: ""
   last_verified: 2026-04-18
+
+- name: Rerun
+  url: https://rerun.io
+  docs_url: https://rerun.io/docs
+  description: SDK and viewer for logging, visualizing, and querying multimodal robotics and sensor data.
+  category: sdks-and-developer-tooling
+  github: rerun-io/rerun
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: cuRobo
+  url: https://nvlabs.github.io/curobo/latest/
+  description: CUDA-accelerated library for inverse kinematics, collision checking, and trajectory optimization.
+  category: sdks-and-developer-tooling
+  github: NVlabs/curobo
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Templates and Example Projects ----------------
 
