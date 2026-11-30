@@ -132,9 +132,9 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
-- name: GigaBrain-0
+- name: GigaBrain
   url: https://github.com/open-gigaai/giga-brain-0
-  description: Vision-language-action model trained with world-model-generated data. Code, training workflow, and model weights on Hugging Face.
+  description: Vision-language-action model family (GigaBrain-0 to 0.7) trained with world-model-generated data. Code, training workflow, and Apache-2.0 weights on Hugging Face.
   category: robotics-foundation-models
   github: open-gigaai/giga-brain-0
   license: Apache-2.0
@@ -181,7 +181,7 @@
 - name: DreamDojo
   url: https://dreamdojo-world.github.io
   docs_url: https://github.com/NVIDIA/DreamDojo
-  description: Generalist robot world model pretrained on large-scale human video, with official code (ICML 2026).
+  description: Generalist robot world model pretrained on large-scale human video, with official code and released weights.
   category: world-models
   github: NVIDIA/DreamDojo
   license: Apache-2.0
@@ -828,7 +828,7 @@
   description: Shared capture stack for teleoperation (Isaac Teleop) and egocentric human-data capture, with device plugins and retargeters.
   category: teleop-and-data-collection
   github: NVIDIA/IsaacCapture
-  license: Apache-2.0
+  license: "Apache-2.0 (default); EgoPost: OpenMDW-1.1"
   b2_integration: ""
   last_verified: 2026-11-30
 
@@ -895,7 +895,7 @@
   description: SDK and viewer for logging, visualizing, and querying multimodal robotics and sensor data.
   category: sdks-and-developer-tooling
   github: rerun-io/rerun
-  license: Apache-2.0
+  license: MIT OR Apache-2.0
   b2_integration: ""
   last_verified: 2026-11-30
 
