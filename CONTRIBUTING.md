@@ -6,7 +6,7 @@ Thanks for your interest in contributing. This list covers open-source tools for
 
 1. Fork this repo.
 2. Edit **`entries.yaml`** only. Do not edit `README.md` or `llms.txt` — those are regenerated.
-3. Place your entry in the appropriate category (see `categories.yaml`).
+3. Set `category` to a slug from `categories.yaml`, and add your entry directly below the last existing entry of that category in `entries.yaml`, not at the end of the file. Appending at the end makes every open PR conflict with the others.
 4. Open a PR. One entry per PR.
 
 ## What belongs in the list
