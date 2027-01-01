@@ -82,6 +82,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[SAPIEN](https://sapien.ucsd.edu)** – Physics-rich simulation platform for articulated objects and robot manipulation. PhysX 5 GPU parallelization, ray-traced rendering, and depth-sensor simulation. Underlying engine for ManiSkill. [Docs](https://sapien-sim.github.io/docs/) | SDK: Python
 - **[Webots](https://cyberbotics.com)** – Open-source 3D robot simulator by Cyberbotics. Supports ROS 2, Python, C/C++, Java, and MATLAB controllers. Includes 200+ robot models and physics via ODE. [Docs](https://cyberbotics.com/doc/guide/index)
 - **[WheeledLab](https://uwrobotlearning.github.io/WheeledLab/)** – Sim-to-real framework for low-cost wheeled robots integrated with Isaac Lab. Provides environments, domain randomization, and sensor simulation for HOUND, MuSHR, and F1Tenth platforms. RSS 2025 demo paper. [Docs](https://github.com/UWRobotLearning/WheeledLab)
+- **[BotsTest AI Lab](https://ai.botstest.com/)** – Zero-install browser embodied-AI and MuJoCo WASM workbench with 74 official robot models, 41 benchmarks, 18 VLA policy specs (ACT, SmolVLA, π0.5, RT-1-X), and an OXE/LeRobot/OpenPI lab
 
 ## Robot Learning Frameworks
 
